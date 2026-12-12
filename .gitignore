@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ROS 2 generated files
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Large research data
+datasets/*
+model/*
+logs/*
+
+# Keep directory placeholders
+!datasets/.gitkeep
+!models/.gitkeep
+!logs/.gitkeep
+
+# Temporary files
+*.tmp
+*.swp
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
